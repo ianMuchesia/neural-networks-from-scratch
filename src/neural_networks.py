@@ -102,6 +102,8 @@ class NeuralNetwork:
         Z = np.exp(Z)
         Z = Z / np.sum(Z,axis=1,keepdims=True)
         
+        return Z
+        
         
     def forward(self,X):
         #1. Hidden Layer LInear part Z1
